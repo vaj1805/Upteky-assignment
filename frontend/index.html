@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feedback Dashboard</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Feedback Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Feedback Management Dashboard</h1>
+
+      <section class="form-section">
+        <h2>Submit Feedback</h2>
+        <form id="feedbackForm">
+          <div class="row">
+            <label>Name</label>
+            <input id="name" required />
+          </div>
+          <div class="row">
+            <label>Email</label>
+            <input id="email" type="email" required />
+          </div>
+          <div class="row">
+            <label>Message</label>
+            <textarea id="message" rows="3" required></textarea>
+          </div>
+          <div class="row">
+            <label>Rating</label>
+            <select id="rating" required>
+              <option value="">Select</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+            </select>
+          </div>
+          <div class="row">
+            <button type="submit">Submit</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="analytics">
+        <div class="card">
+          <h3>Total Feedbacks</h3>
+          <p id="total">—</p>
+        </div>
+        <div class="card">
+          <h3>Average Rating</h3>
+          <p id="average">—</p>
+        </div>
+        <div class="card">
+          <h3>Positive (4+)</h3>
+          <p id="positive">—</p>
+        </div>
+        <div class="card">
+          <h3>Negative (&lt;3)</h3>
+          <p id="negative">—</p>
+        </div>
+      </section>
+
+      <section class="table-section">
+        <h2>All Feedbacks</h2>
+        <table id="feedbackTable">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Rating</th>
+              <th>Message</th>
+              <th>Created At</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
